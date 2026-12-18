@@ -5,18 +5,12 @@ export const lessonFive = {
 [
     //عشان تضيف فيديو من اليوتيوب خد الرابط من embed
     { type: "button", id: "5vid0", text: "الأهداف", icon: "intro", time: "" },
-    { type: "button", id: "5act1", text: " التهيئة", icon: "activity" },              
-   // { type: "modal", id: "book4", text: "    ", icon: "intro" },
-    { type: "button", id: "5vid1", text: "  الحياة الثقافية والفكرية   ", icon: "video" },
-    { type: "button", id: "5vid2", text: " الثقافة العربية قبل الإسلام    ", icon: "video" },
-    { type: "button", id: "5vid3", text: " الادب والعلوم  ", icon: "video" },
-    { type: "button", id: "5act2", text: " نشاط ", icon: "activity" },
-    { type: "button", id: "5vid4", text: "   أغراض الشعر العربي   ", icon: "video" },
-    { type: "button", id: "5act3", text: " نشاط ", icon: "activity" },
-    { type: "button", id: "5vid5", text: " العلوم التي برع فيها العرب   ", icon: "video" },
-    { type: "button", id: "5vid6", text: "  الفنون والعمارة   ", icon: "video" },
-    { type: "button", id: "5act4", text: " نشاط ", icon: "activity" },
-    { type: "button", id: "5act5", text: " تقويم", icon: "activity" },
+    { type: "button", id: "5act1", text: " الاختبار القبلي ", icon: "activity" },
+    { type: "button", id: "5act2", text: " نشاط ", icon: "activity" },            
+    { type: "button", id: "5vid1", text: "  مفهوم التعزيز   ", icon: "video" },
+    { type: "button", id: "5vid2", text: "  أنواع التعزيز   ", icon: "video" },
+    { type: "button", id: "5vid3", text: " ضوابط  للتعزيز  ", icon: "video" },
+    { type: "button", id: "5act3", text: " تقويم", icon: "activity" },
 ],
 
   videoMap: 
@@ -34,11 +28,11 @@ export const lessonFive = {
 
   formLinks: 
   {
-    "5act1":   " https://forms.gle/GCXpxNg85fW6ZfEV6 ",
-    "5act2":   " https://forms.gle/NJUKpVQbRsFNePtt6 ",
-    "5act3":   " https://forms.gle/rJ1bTDuMgonjx4iT7 ",
-    "5act4":   " https://forms.gle/EwjxpJDsV4GGqdQx6 ",
-    "5act5":   " https://forms.gle/UyD2ZsXydXMNPVw39 ",
+    "5act1":   " https://forms.gle/Dn7wi4bxv5Zw8pNN8  ",
+    "5act2":   " https://forms.gle/Uc5cJjRKra2xSTGF8  ",
+    "5act3":   " https://forms.gle/QvQm2tW9Gt8LNPav9  ",
+    "5act4":   "   ",
+    "5act5":   "   ",
     "5act6":   "  ",
     "5act7":   "  ",
     "5act8":   "  ",
